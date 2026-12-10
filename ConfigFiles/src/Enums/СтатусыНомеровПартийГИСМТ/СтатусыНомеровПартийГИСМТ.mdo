@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="438a7e66-26eb-4e6c-bd1c-145347d2044b">
+  <producedTypes>
+    <refType typeId="c72ad636-f099-45a0-b429-6f23f8fdccea" valueTypeId="41c59d53-9058-4798-a1b8-9209c0ebdf27"/>
+    <listType typeId="5cfe3c60-2aa4-4902-98c4-c0184e337950" valueTypeId="c8c75dbf-c423-4689-9206-f26c6f09b80f"/>
+    <managerType typeId="1bc2b662-809a-4994-9631-dcbcf2cc8d14" valueTypeId="08c4e9a2-64a1-4890-b3ab-eb7a8cd1a6f3"/>
+  </producedTypes>
+  <name>СтатусыНомеровПартийГИСМТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы номеров партий ГИС МТ</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4787ed4d-4c67-47a7-be7f-e98d2c8b7f6e">
+    <name>Зарезервирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарезервирован</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="71c70351-cfcf-4357-9b0b-9315f412e25c">
+    <name>Зарегистрирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарегистрирован</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

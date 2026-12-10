@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ccdd89f-1e4b-44ed-9381-5e219b8d38d3">
+  <producedTypes>
+    <managerType typeId="fa4fc164-842d-4a06-be57-db9a3e59574e" valueTypeId="5fbeb408-54c1-40f0-92dd-d5044ba68207"/>
+    <valueManagerType typeId="0d9148c4-7338-4817-8360-8b30b2e4f746" valueTypeId="0a884f09-3547-41b9-bec4-932ba3121f4f"/>
+    <valueKeyType typeId="ce616e31-6381-48cb-8229-ccf7a3445073" valueTypeId="95c925dc-cdc5-4560-8bcb-3103976edcef"/>
+  </producedTypes>
+  <name>ЕдиницаИзмеренияМетрИС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Единица измерения метр ИС</value>
+  </synonym>
+  <type>
+    <types>DefinedType.Упаковка</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <fillChecking>ShowError</fillChecking>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

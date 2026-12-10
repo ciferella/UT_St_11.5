@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be5d8d0f-e5de-42b1-b255-0d4f802d5b84">
+  <producedTypes>
+    <selectionType typeId="05dfddf6-2997-4836-a7cb-407266adc04c" valueTypeId="e31516fc-fca7-44a5-b175-88ccbf325086"/>
+    <listType typeId="6db33bfb-0601-4cf6-938c-dca2c7a9f972" valueTypeId="430231ea-dbd5-4474-b1a0-9a3a80cb3c92"/>
+    <managerType typeId="6cb54cb1-2cbb-4699-8aa0-fc9d908d6a5d" valueTypeId="f8a25a4f-0dbd-4bdd-91e0-06c96b8eb9c9"/>
+    <recordSetType typeId="d8eeabe1-f226-48da-a5b5-3843b95b24f5" valueTypeId="2c0c17f3-1c03-49a9-94fa-eb56e06fa0b0"/>
+    <recordKeyType typeId="8ba9c0c7-f515-41e1-bf05-c2ab4187c4d8" valueTypeId="8f9feb63-0f9b-40f7-99ef-d75e278e23e1"/>
+    <recordType typeId="78636ddb-419b-413a-be71-45ad26166b3b" valueTypeId="04f31545-78bd-4d46-ab74-a62add7e232c"/>
+    <recordManagerType typeId="e03a86af-5cb6-4b8d-af15-c0ea30acbb31" valueTypeId="1c45bd58-c748-4649-80d2-e5ce747a663d"/>
+  </producedTypes>
+  <name>НастройкиДополнительныхСвойствНоменклатурыИС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки дополнительных свойств номенклатуры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.НастройкиДополнительныхСвойствНоменклатурыИС.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.НастройкиДополнительныхСвойствНоменклатурыИС.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Настройка дополнительных свойств номенклатуры</value>
+  </recordPresentation>
+  <attributes uuid="56354bdf-959b-4973-8460-ebb68192337e">
+    <name>Изменен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изменен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4a9f82a5-1e3b-47c3-ad2d-31e277c36150">
+    <name>ПометкаУдаления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пометка удаления</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="4ba2b404-39f6-468e-a6f5-de0e01006826">
+    <name>ЭлементКонструктора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Элемент конструктора</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЭлементыКонструктораВидовПродукцииИС</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="273376e2-7c9e-4fcd-aab5-c0379ca5ec24">
+    <name>ВидПродукции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид продукции</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыПродукцииИС</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="49e46948-bfe3-4db5-b550-52d0c499d39a">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f41917e7-cbe6-4c88-9381-61d6d685870b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,17 @@
+# Кэш и служебные каталоги Eclipse / 1C:EDT
+.metadata/
+.settings/
+*.tmp
+*.bak
+*.log
+
+# Локальные данные и временные выгрузки
+*.cf
+*.cfe
+*.epf
+*.erf
+*.dt
+
+# Файлы ОС (если не вынесены в глобальный gitignore)
+Thumbs.db
+.DS_Store

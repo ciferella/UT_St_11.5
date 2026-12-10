@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3bb14b1d-4606-4b4b-88bd-a5ff43fa3bb1">
+  <producedTypes>
+    <selectionType typeId="6a8e145d-3127-46da-ba37-c2b2570a6e42" valueTypeId="97f8ce33-6576-449d-aa04-7cf99ba45db9"/>
+    <listType typeId="69988d40-014d-4e33-a1e3-e02da8054fa0" valueTypeId="e971d472-6195-48d5-b086-77056c605c3d"/>
+    <managerType typeId="c2563b11-3738-4c3f-a27b-965678dbc5b4" valueTypeId="80d44690-7d51-41d5-903b-e81663ed1193"/>
+    <recordSetType typeId="c9eed6cb-ddb0-4937-ae93-d57aa2692c73" valueTypeId="277e7a71-e60f-4086-98b2-cca37ca51057"/>
+    <recordKeyType typeId="4d7b960e-5d8c-4ff6-babc-fabd6351dcd4" valueTypeId="e8f5651a-57c4-4871-b172-0fa750b5bad5"/>
+    <recordType typeId="fa62db47-d897-4c9d-8224-e8ac9eca946b" valueTypeId="dc75d272-20a3-4266-8932-a60246eab820"/>
+    <recordManagerType typeId="efbf642f-769f-434b-a3ef-eea1f66aa8ce" valueTypeId="82fac0d6-8c94-4a24-9fbe-462fe9923440"/>
+  </producedTypes>
+  <name>СведенияОФайлахСообщенийЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сведения о файлах сообщений ЭДО</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="91893b9c-0441-474f-b9d7-6639744a24eb">
+    <name>ИдентификаторДокументооборота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор документооборота</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ИдентификаторДокументаОснованияЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <attributes uuid="f5f5c00f-2f17-4b31-b474-9f74116f8e44">
+    <name>ИмяФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя файла</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="80a9b56d-3116-4318-aad6-06e65dc5bc2b">
+    <name>УдалитьФайлСообщенияЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>(не используется) УдалитьФайлСообщенияЭДО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СообщениеЭДОПрисоединенныеФайлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="be9eb422-e562-45db-ad5b-705fd5f92d5c">
+    <name>Хеш</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>32</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a7c1b3f2-4d8e-4e6a-9b2c-7f5e3d1a8c4b">
+    <name>ФайлСообщенияЭДО</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл сообщения ЭДО</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СообщениеЭДОПрисоединенныеФайлы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

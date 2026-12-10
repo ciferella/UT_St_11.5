@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bbe7e762-9425-43d5-a7b2-40880a205e0d">
+  <producedTypes>
+    <objectType typeId="646bbf93-541c-4f83-801f-8266945722c8" valueTypeId="c57466cf-d6be-475a-965c-0a6344f9cb0b"/>
+    <refType typeId="5ed81be6-dbf5-4dca-b59f-b9478c55d191" valueTypeId="f67019a9-6dc4-48f6-8a7d-9520cbf0604e"/>
+    <selectionType typeId="0f766b8c-632c-4007-ba15-4f5cc9b87f04" valueTypeId="82db0eb9-e917-470d-87e3-3d407e2308d4"/>
+    <listType typeId="b4f5bdde-737f-46b9-9529-5bfa50e75feb" valueTypeId="c5650d4b-039b-4536-adb5-c4227f49f986"/>
+    <managerType typeId="7224436a-6455-47df-9dbc-14c096f6a7a0" valueTypeId="1c902846-bb31-43e0-a505-1385783611d9"/>
+  </producedTypes>
+  <name>ЭлектроннаяCкладскаяРасписка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Электронная cкладская расписка</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЭлектроннаяCкладскаяРасписка.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Электронная складская расписка</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Электронная складская расписка</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>11</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <numberPeriodicity>Year</numberPeriodicity>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЭлектроннаяCкладскаяРасписка.Form.ОсновнаяФорма</defaultObjectForm>
+  <defaultListForm>Document.ЭлектроннаяCкладскаяРасписка.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.ЭлектроннаяCкладскаяРасписка.Form.ФормаВыбора</defaultChoiceForm>
+  <posting>Deny</posting>
+  <realTimePosting>Deny</realTimePosting>
+  <registerRecordsDeletion>AutoDeleteOff</registerRecordsDeletion>
+  <sequenceFilling>AutoFillOff</sequenceFilling>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="5679f83b-40e1-45d3-98d7-e131cfa9adc5">
+    <name>ТитулЭкспедитораНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="56e80398-f187-4113-b5c4-1eed2e285a8f">
+    <name>ТитулЭкспедитораДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0673528b-a23f-40d3-b34c-becdeedfc8b5">
+    <name>СсылкаТитулЭкспедитораЭкспедитор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказчик</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО_ЭПД</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификационные сведения о лице, имеющем отношение к перевозке (об участнике перевозки)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="422d167b-8ab1-48c5-a4e0-e0075a055a11">
+    <name>СсылкаТитулЭкспедитораСоставитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка титул экспедитора составитель</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО_ЭПД</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификационные сведения о лице, имеющем отношение к перевозке (об участнике перевозки)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3ed5fc27-2875-417b-911f-684951bf395c">
+    <name>ТитулЭкспедитораИдентификаторФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор файла</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификатор файла</value>
+    </toolTip>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="931a3be8-1a4e-4172-9418-946aed7d9e9a">
+    <name>ТитулЭкспедитораДатаФормированияФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата формирования файла</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата формирования файла обмена информации фрахтователя</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="000c7ef1-5ce9-4f8c-82fe-c8c696995fbf">
+    <name>ТитулЭкспедитораВремяФормированияФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время формирования файла</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Time</dateFractions>
+      </dateQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Время формирования файла обмена информации фрахтователя</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a99c6afe-ed38-41fd-ad33-765af7f62d71">
+    <name>УИДМинтранс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уникальный идентификатор документа заказ-наряда</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Уникальный идентификатор документа заказ-наряда</value>
+    </toolTip>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="51eb9594-33bd-457f-a38e-a5eaf96a10e9">
+    <name>ВидДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид документа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументовЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="579d56f0-5b87-4292-ba7c-6054488640e6">
+    <name>ЭтоВходящий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это входящий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="371ccaa7-cccd-4eb8-ba49-4aace80e809f">
+    <name>ТекущийПолученныйТитул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий полученный титул</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыЭлементовРегламентаЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="761482d4-1dd0-4e6e-9e09-a902f43a52f8">
+    <name>ТекущийТитул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий титул</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыЭлементовРегламентаЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="621f60ce-1411-428e-b65c-0097c6381e03">
+    <name>РольУчастника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль участника</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5cd68363-72bb-4f4b-b3b7-31fb66c6d0e1">
+    <name>ИдентификаторЭкспедитора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор экспедитора</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>46</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f253f54c-88b6-41eb-9985-db4f9c190735">
+    <name>ИныеПолучателиСтрока</name>
+    <synonym>
+      <key>ru</key>
+      <value>Иные получатели строка</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="33ed959f-2709-4ace-9180-e27cd90525a2">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1ac249ab-f689-46b5-ac4b-70ac4fde6060">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>DefinedType.Организация</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="77bbe72d-1d5a-454e-90e8-5154f6d51eda">
+    <name>ТекущийШаг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий шаг</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0c85a532-deb3-4a2e-acb1-456a46e9edd5">
+    <name>ТекущийШагВыполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий шаг выполнен</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="dd3c0154-9dd8-4dad-a9e5-6db4026c246f">
+    <name>СсылкаТитулЭкспедитораЗаказчик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказчик</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО_ЭПД</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Идентификационные сведения о лице, имеющем отношение к перевозке (об участнике перевозки)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="065a4384-08a7-4c38-9f2e-8b792800ea00">
+    <name>ИдентификаторЗаказчика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор заказчика</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>46</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="a8ca96e0-d9e1-4602-93a3-af0a6acddf15">
+    <name>ИныеПолучатели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Иные получатели документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4e19b0a1-a217-488c-b440-34d636628d33">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a0f410d9-2b2c-481b-b752-8ede289b97b2">
+    <name>СторонаПодписавшаяДокумент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сторона, подписавшая документ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="51df67c1-cdf5-4c93-9cb5-de03c1da9aae">
+    <name>ТитулЭкспедитораДоговор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договор транспортной экспедиции</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="bad62400-f65d-4dda-943e-4fcc4badf001">
+    <name>ТитулЭкспедитораСоставительДоверенность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание составления документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="065f2610-a9ff-4bf0-a828-a40194b4cad7">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7e54389e-60ff-4418-99a4-b29fcd78f638">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c801931e-030a-4d7f-bf85-b7f854df1b85">
+    <name>ТитулЭкспедитораСопроводительныеДокументы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения о сопроводительных документах</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1e26876a-8810-42c0-83da-8dd952aa92d1">
+    <name>ТитулЭкспедитораРеквизитыСторонСопроводительныхДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизиты сторон</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f7f34450-b85e-40b5-8a5e-352e88de914d">
+    <name>ТитулЭкспедитораОписаниеГруза</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание груза</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ed76a5c9-c741-4d95-a35e-b2b602458899">
+    <name>ТитулЭкспедитораГрузСвКонтейн</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения о контейнере</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="eb15de05-5a26-4e91-88b2-775a1d718198">
+    <name>ТитулЭкспедитораГрузСвКонтейнНомПломб</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номера пломб, наложенных на контейнер</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4f55c53e-1bac-4d42-8226-109f62a70cd7">
+    <name>ТитулЭкспедитораГрузРеквизитыСторонСопрДокПарт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизиты сторон</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ca891dec-4be4-4808-87dd-c3bf9cad0642">
+    <name>ТитулЭкспедитораГрузРеквЗаказПокРеквизитыСторон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизиты сторон</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ad61ce4b-1f15-4033-a688-ac5ced9d4e2d">
+    <name>ТитулЭкспедитораОписаниеГрузаКодТовОКПД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код по ОКПД 2</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="64d7285f-76d1-4ddc-aa73-75e6fb6ef1b3">
+    <name>ТитулЭкспедитораОписаниеГрузаКодГрузГНГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код гармонизированной номенклатуры груза (ГНГ)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c0825c51-1454-4850-bf07-66a05d60fbbd">
+    <name>ТитулЭкспедитораОписаниеГрузаКодГрузЕТСНГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код единой тарифно-статистической номенклатуры груза (ЕТСНГ)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="fae6f767-f271-4c79-9a77-a4b2ae226793">
+    <name>ТитулЭкспедитораОписаниеГрузаСвОпаснГруз</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения об опасном грузе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="55348f0d-b94c-4d0d-a68c-bc10067ef091">
+    <name>ТитулЭкспедитораОписаниеГрузаМарк</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перечень маркировок груза</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="25617100-2653-4422-97d5-e2905e826d0c">
+    <name>ТитулЭкспедитораОписаниеГрузаНомКонтейн</name>
+    <synonym>
+      <key>ru</key>
+      <value>Перечень контейнеров</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="954473c6-6fd6-405d-97b4-71b0f2dcf5ca">
+    <name>ТитулЭкспедитораОписаниеГрузаСвСтрПроисх</name>
+    <synonym>
+      <key>ru</key>
+      <value>Страна происхождения</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="8a3158ab-922c-4ee0-8f19-fe7e09685c25">
+    <name>ТитулЭкспедитораОписаниеГрузаИнфУпГруз</name>
+    <synonym>
+      <key>ru</key>
+      <value>Упаковка груза</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="cab66762-b908-435a-807e-567b524e5529">
+    <name>ТитулЭкспедитораОписаниеГрузаСвГосСист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учет в ГИС</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f2dbee33-b940-42b4-bf79-6f2f978599ed">
+    <name>ТитулЭкспедитораГрузСопрДокПарт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы на партию груза</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1cc7cc5d-045e-43f3-b9c9-defdfeafd7dd">
+    <name>ТитулЭкспедитораГрузРеквЗаказПок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизиты заказа покупателя</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="bec7f1a6-fd60-4edd-ae09-505c48002f8d">
+    <name>ТитулЭкспедитораСведСклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения о складе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f4cb0d0f-e405-4e17-9cba-8db7fa33710c">
+    <name>ТитулЭкспедитораГрузУслПриемГрОснДовПриемГрХран</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основание, по которому экономический субъект является лицом, осуществляющим прием груза на хранение (склад)</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f71672c6-7d3d-4f1a-aba9-6aace83008c4">
+    <name>ТитулЭкспедитораГрузСвСтрахПолис</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизиты страхового полиса</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="87c66009-5d15-4f7f-bbfe-a62a9a22d1f0">
+    <name>ТитулЭкспедитораГрузСвСтрахУслСтрах</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условия страхования, касающиеся конкретной отгрузки</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c906839a-6072-4853-8dec-b201f05b3e50">
+    <name>ТитулЭкспедитораГруз</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сведения о грузе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="5c0d94bd-a473-4e73-8b89-5f910daf5852">
+    <name>ТитулЭкспедитораГрузУслПриемГр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условия приема груза экспедитором на складское хранение</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="80271a2d-fe7d-49a0-ab19-a7c96db942be">
+    <producedTypes>
+      <objectType typeId="e3984812-46f4-4518-9552-f38f3e2f0e33" valueTypeId="bb743c97-f5b4-473f-b401-54d296fb71c0"/>
+      <rowType typeId="be12b65e-6b58-4e70-a3a3-976eb0037362" valueTypeId="f1627be4-d414-45cc-9901-d0779a816dba"/>
+    </producedTypes>
+    <name>ДокументыОснования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы основания</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="22a644d8-7413-4c57-9542-4bce61759423">
+      <name>ДокументОснование</name>
+      <synonym>
+        <key>ru</key>
+        <value>Документ основание</value>
+      </synonym>
+      <type>
+        <types>DefinedType.ДокументыОснованияЭСР_ЭПД</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="912e0d14-1336-4b9a-8866-bf5622364031">
+    <name>ЭД_ru</name>
+    <synonym>
+      <key>ru</key>
+      <value>Э д ru</value>
+    </synonym>
+  </templates>
+  <templates uuid="a3d99084-85c5-4e2a-9e68-3a4d41844d14">
+    <name>СхемаТитулЭкспедитора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема титул экспедитора</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="ca5fd906-5293-48ca-950f-255f3d3298bc">
+    <name>СоответствиеИменРеквизитов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Соответствие имен реквизитов</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

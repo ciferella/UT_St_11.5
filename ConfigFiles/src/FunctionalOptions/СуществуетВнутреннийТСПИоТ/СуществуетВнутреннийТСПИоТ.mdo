@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9c82e6c7-eedb-4ddf-95b8-54d1ac89a2da">
+  <name>СуществуетВнутреннийТСПИоТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Существует внутренний ТСПИо Т</value>
+  </synonym>
+  <location>Constant.СуществуетВнутреннийТСПИоТ</location>
+  <privilegedGetMode>true</privilegedGetMode>
+</mdclass:FunctionalOption>

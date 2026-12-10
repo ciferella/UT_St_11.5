@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="57f03526-906b-4e79-8325-c289bb6c67c2">
+  <producedTypes>
+    <containerType typeId="6e71a09e-8963-4b22-a0ff-9fa502c10377" valueTypeId="cc29c312-a29f-45c6-a15d-382d5e7459c2"/>
+  </producedTypes>
+  <name>ДоговорЭПД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Договор ЭПД</value>
+  </synonym>
+  <comment>Договор ЭПД</comment>
+  <type>
+    <types>CatalogRef.ДоговорыКонтрагентов</types>
+  </type>
+</mdclass:DefinedType>

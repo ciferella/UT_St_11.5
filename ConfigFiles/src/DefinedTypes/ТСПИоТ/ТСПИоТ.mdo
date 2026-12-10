@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="64c4fe11-b4d9-448b-a79e-a1e956a4bcbb">
+  <producedTypes>
+    <containerType typeId="f94f0723-4b25-45ec-8db7-cb0bfee468bb" valueTypeId="77597e71-0e3a-4de1-b8fd-24caf4f0b94e"/>
+  </producedTypes>
+  <name>ТСПИоТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>ТС ПИоТ</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ТСПИоТ</types>
+  </type>
+</mdclass:DefinedType>

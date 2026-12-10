@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="391cc640-9ac5-4c0a-9090-afa111f1f2b1">
+  <name>ОстаткиВиртуальногоСкладаГИСМТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки виртуального склада ГИС МТ</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

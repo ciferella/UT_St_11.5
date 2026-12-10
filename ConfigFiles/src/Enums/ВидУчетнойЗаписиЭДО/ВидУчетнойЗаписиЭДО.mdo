@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d36eed7c-787d-4206-a268-ebfe4f5e04eb">
+  <producedTypes>
+    <refType typeId="ad57ae70-2d86-41d5-90a3-baf964dab9f4" valueTypeId="1c952cd8-e877-4cea-9927-df208491bbaf"/>
+    <listType typeId="cdece045-4273-4bf5-ae1f-93d3ebd4c55d" valueTypeId="463d09b9-6809-426c-b6e8-98584463b8e1"/>
+    <managerType typeId="31f6c693-0031-4fbc-84d9-290ea507746e" valueTypeId="af90f447-15d0-46c1-8477-6accb8759c42"/>
+  </producedTypes>
+  <name>ВидУчетнойЗаписиЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вид учетной записи ЭДО</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="0216cb06-1307-4c85-8b65-2bb5796f7a88">
+    <name>ЮридическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юридическое лицо</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d3d57906-1d2d-4e88-b1e0-9ed5ec5a4578">
+    <name>ИндивидуальныйПредприниматель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Индивидуальный предприниматель</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="76e7c127-9a80-406b-bf9c-1019d1cb3809">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ef04cab-fbe7-402f-a8fb-9ec67176049c">
+  <producedTypes>
+    <refType typeId="f982b148-8a7e-43ab-beff-0eb5b15d45f6" valueTypeId="df5e9e3e-69ac-4923-a42c-bfd435259265"/>
+    <listType typeId="01f97620-2c4d-48d9-826e-2c15b64075f2" valueTypeId="acced7ad-3bd4-477c-9bac-bf9a31738ba9"/>
+    <managerType typeId="d58b230e-f251-4c98-9593-d60e228b2329" valueTypeId="e4d5c2a1-1234-5678-90ab-cdef12345678"/>
+  </producedTypes>
+  <name>ВерсииAPIТСПИоТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версии API ТС ПИоТ</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="df44dbd9-a886-4bb6-bfa6-194be7fbcabc">
+    <name>V1</name>
+    <synonym>
+      <key>ru</key>
+      <value>V1</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f4a5cedf-1883-4487-8073-298c5a7e0663">
+    <name>V2</name>
+    <synonym>
+      <key>ru</key>
+      <value>V2</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="08f36915-c30c-437f-a1c6-a99067c68ba4">
+    <name>V3</name>
+    <synonym>
+      <key>ru</key>
+      <value>V3</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

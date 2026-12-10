@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cf6d8c01-8f2c-449a-8862-9faddba0806a">
+  <producedTypes>
+    <managerType typeId="0d673b19-2ecb-49bf-9fbb-86f2ec1e9ba7" valueTypeId="7a7edbbf-126c-4ac2-b6f7-656337b5e9af"/>
+    <valueManagerType typeId="3c072ee3-de9e-4193-927a-a2923ac47800" valueTypeId="9802e0f6-2c99-4e80-859f-e525776e5ac8"/>
+    <valueKeyType typeId="7b3e6662-e127-415c-b38f-683afb492752" valueTypeId="5e613072-5880-4dee-9c03-e28c8f1bf972"/>
+  </producedTypes>
+  <name>СрокХраненияНомеровПартийГИСМТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Срок хранения номеров партий ГИС МТ</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="22e2aa4f-8683-4a53-9cf6-3b3047ed1cab">
+  <name>ЧерновикиЭДОВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Черновики ЭДО вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

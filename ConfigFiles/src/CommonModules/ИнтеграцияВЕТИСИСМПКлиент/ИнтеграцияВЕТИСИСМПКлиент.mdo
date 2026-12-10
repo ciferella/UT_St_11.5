@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="063eb4df-5e06-45bc-be56-500263feb240">
+  <name>ИнтеграцияВЕТИСИСМПКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция ВЕТИС ИСМП Клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e3cc1403-8088-49d1-bc65-65c578d1b5be">
+  <name>СервисEDI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервис 1С:EDI</value>
+  </synonym>
+  <comment>Подсистема обмена электронными документами через сервис 1С:EDI</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.СервисEDI</content>
+  <content>CommonModule.СервисEDIКлиент</content>
+  <content>CommonModule.СервисEDIВызовСервера</content>
+  <content>CommonModule.СервисEDIСлужебный</content>
+  <content>CommonModule.СервисEDIСлужебныйКлиент</content>
+  <content>CommonForm.ВводНастроекОтправкиЧерезСервис1СEDI</content>
+  <content>InformationRegister.СведенияОФайлахСообщенийЭДО</content>
+  <content>CommonModule.СервисEDIСлужебныйКлиентСервер</content>
+  <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ОбменСКонтрагентами</parentSubsystem>
+</mdclass:Subsystem>

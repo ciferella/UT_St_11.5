@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f52df296-377d-44d3-b675-a6f7638d1133">
+  <producedTypes>
+    <managerType typeId="0e80620e-548e-4af8-8f31-bb93fb126c54" valueTypeId="e0b3789b-696f-4df2-8122-0d305f9ba16e"/>
+    <valueManagerType typeId="c6191ea9-0d25-414f-99cc-5997e1b8b998" valueTypeId="92a68c4e-e71e-42f1-9414-9f244e3aad41"/>
+    <valueKeyType typeId="4b93d885-dcef-4235-b355-90619871f53d" valueTypeId="e9068204-122c-4209-ba62-e9c281184297"/>
+  </producedTypes>
+  <name>СуществуетВнутреннийТСПИоТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Существует внутренний ТСПИо Т</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

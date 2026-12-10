@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c0d502ec-5cd9-4c9e-8a0b-c22ac226e6b8">
+  <name>НумерацияЭПДКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Нумерация ЭПД (клиент)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

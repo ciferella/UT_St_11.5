@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a8fd1c1a-d09d-42af-8395-9aa8ae42ea18">
+  <name>ПередУдалениемМашиночитаемойДоверенностиБЭД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перед удалением машиночитаемой доверенности БЭД</value>
+  </synonym>
+  <source>
+    <types>DefinedType.МашиночитаемаяДоверенностьОбъектБЭД</types>
+  </source>
+  <event>BeforeDelete</event>
+  <handler>CommonModule.МашиночитаемыеДоверенностиСлужебный.ПередУдалениемМашиночитаемойДоверенности</handler>
+</mdclass:EventSubscription>

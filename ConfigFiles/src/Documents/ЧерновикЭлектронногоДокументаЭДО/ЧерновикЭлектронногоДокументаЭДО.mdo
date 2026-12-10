@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="72ec01f7-35dd-4ea5-b9d5-613d556e1e05">
+  <producedTypes>
+    <objectType typeId="1150e512-ef2f-4724-a065-00a8d5ae083a" valueTypeId="fc81b077-de30-48cc-87a2-8769a96c0d4b"/>
+    <refType typeId="eb595c3a-e3b1-4a88-addc-0baa32cbfa39" valueTypeId="dd37717b-98fa-40f7-af97-3e142dd39785"/>
+    <selectionType typeId="8447f56b-a774-4c45-90c7-2f4a76cf07c7" valueTypeId="11c2fb53-bc92-4120-b0a4-295bc782d4ef"/>
+    <listType typeId="8d3c81cf-2a43-4593-b7e6-971edc82ca27" valueTypeId="cab78484-808f-4fb5-8285-2e1fd4aa01d1"/>
+    <managerType typeId="7a0f85af-c0ca-44b8-860b-a660110fe15e" valueTypeId="5b11f251-a699-4cd9-b6e8-18db46ea270d"/>
+  </producedTypes>
+  <name>ЧерновикЭлектронногоДокументаЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Черновик электронного документа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Posted</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Date</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Number</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockFields>Document.ЧерновикЭлектронногоДокументаЭДО.Attribute.ЭлектронныйДокументИсточник</dataLockFields>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Шаблон электронного документа</value>
+  </objectPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <numberPeriodicity>Month</numberPeriodicity>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЧерновикЭлектронногоДокументаЭДО.Form.ФормаДокумента</defaultObjectForm>
+  <defaultChoiceForm>Document.ЧерновикЭлектронногоДокументаЭДО.Form.ФормаВыбора</defaultChoiceForm>
+  <posting>Deny</posting>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <choiceHistoryOnInput>DontUse</choiceHistoryOnInput>
+  <attributes uuid="2c326139-bc4f-4f56-a56e-3b7ff00a25f4">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>32</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="feb4ad9b-5ad2-4ebc-84e3-46dfd355fde7">
+    <name>ЭлектронныйДокументИсточник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Электронный документ источник</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЭлектронныйДокументВходящийЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1c0949e8-ec62-48cc-8fc1-ae1b98347530">
+    <name>ВидЧерновика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид черновика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументовЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0cf09689-e51c-4521-9fc0-e5c510004152">
+    <name>ОтправительЧерновика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель черновика</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="68ed0fe7-3984-4c42-8fa0-f21f5fa62b01">
+    <name>ОтправительДляДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель для документа</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b45f2279-0ef2-4020-9ee4-3deee8843778">
+    <name>ПолучательДляДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получатель для документа</value>
+    </synonym>
+    <type>
+      <types>DefinedType.УчастникЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="873f8859-c274-4f77-afb6-da38e3c30e20">
+    <name>Отозван</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отозван</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee48d6b4-01b2-4819-b904-93761aedc777">
+    <name>Обработан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработан</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="ba3afc9d-7a65-45f1-83e0-03a4fb3172ac">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="5f74c913-a25a-4ee3-a2ea-6699819914c5">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="f2ecdee0-9263-4254-b182-32454027456c">
+    <producedTypes>
+      <objectType typeId="3196fdc4-739a-42ef-85b4-955f2e7c9271" valueTypeId="8c644909-2d3f-417d-a855-3f85ee076adc"/>
+      <rowType typeId="b3f77dcf-418d-439b-962d-008fd05e8cf6" valueTypeId="04400b31-3940-4cc1-9e74-cbe3c7fa4681"/>
+    </producedTypes>
+    <name>СозданныеДокументы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Созданные документы</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="c3b166b0-3ebe-4cc9-becd-ed102853df38">
+      <name>ЭлектронныйДокумент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Электронный документ</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.ЭлектронныйДокументИсходящийЭДО</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="b94279ef-b311-4fc4-858c-687cc2ccc6f8">
+    <producedTypes>
+      <objectType typeId="f3f3d475-286a-4596-aa5e-461657d23bac" valueTypeId="3ba74990-4913-4f37-beef-fa1fa6d14b79"/>
+      <rowType typeId="c0e0366a-92ae-43bc-9432-4a2c765cbaeb" valueTypeId="216669af-d973-418d-b24d-a6d6c27796d8"/>
+    </producedTypes>
+    <name>РедактируемыеПоля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Редактируемые поля</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="be15d521-189e-4726-8b02-33600b2b8c92">
+      <name>Поле</name>
+      <synonym>
+        <key>ru</key>
+        <value>Поле</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

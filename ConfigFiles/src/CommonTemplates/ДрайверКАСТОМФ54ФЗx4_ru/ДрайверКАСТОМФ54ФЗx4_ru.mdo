@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="920f64ba-d8f2-4fe3-9ae9-9f21f949f1ac">
+  <name>ДрайверКАСТОМФ54ФЗx4_ru</name>
+  <synonym>
+    <key>ru</key>
+    <value>Драйвер &quot;КАСТОМ:ККТ с передачей данных в ОФД&quot;</value>
+  </synonym>
+  <templateType>AddIn</templateType>
+</mdclass:CommonTemplate>

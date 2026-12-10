@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="13eac0a3-1916-41c3-9369-c5e3741865ba">
+  <producedTypes>
+    <containerType typeId="0c71b393-c17c-4157-a9ae-c89c58fdba16" valueTypeId="bd2a74b0-1776-4c4f-a9f7-60213847190c"/>
+  </producedTypes>
+  <name>ДокументыОснованияЭСР_ЭПД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документы основания ЭСР ЭПД</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+  </type>
+</mdclass:DefinedType>

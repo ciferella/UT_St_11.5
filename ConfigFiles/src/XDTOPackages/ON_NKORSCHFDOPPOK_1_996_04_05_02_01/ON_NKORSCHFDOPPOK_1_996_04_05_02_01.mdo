@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a81835a-5480-46bc-98a7-25b0fbccdfad">
+  <name>ON_NKORSCHFDOPPOK_1_996_04_05_02_01</name>
+  <synonym>
+    <key>ru</key>
+    <value>ON_NKORSCHFDOPPOK_1_996_04_05_02_01</value>
+  </synonym>
+  <comment>УКД 5.02 (ЕД-1-26/29@) - Информация покупателя</comment>
+  <namespace>ON_NKORSCHFDOPPOK_1_996_04_05_02_01</namespace>
+</mdclass:XDTOPackage>

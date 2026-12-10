@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0bef3205-43ae-4baf-af4b-dffee449163c">
+  <name>ЧерновикиЭДО</name>
+  <synonym>
+    <key>ru</key>
+    <value>Черновики ЭДО</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.ЧерновикиЭДО</content>
+  <content>CommonModule.ЧерновикиЭДОПовтИсп</content>
+  <content>CommonModule.ЧерновикиЭДОКлиентСервер</content>
+  <content>Document.ЧерновикЭлектронногоДокументаЭДО</content>
+  <content>CommonModule.РегламентыЭДО_Черновики</content>
+  <content>CommonModule.ЧерновикиЭДОКлиент</content>
+  <content>CommonModule.ЧерновикиЭДОВызовСервера</content>
+  <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ОбменСКонтрагентами.Subsystem.ЭлектронныеДокументы</parentSubsystem>
+</mdclass:Subsystem>

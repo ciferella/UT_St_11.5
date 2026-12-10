@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="529f4c6b-0949-4768-ac7b-2bc2e4f32486">
+  <name>МенеджерОборудованияТСПИоТКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Менеджер оборудования ПИоТ</value>
+  </synonym>
+  <comment>Серверные процедуры и функции общего назначения</comment>
+  <clientManagedApplication>true</clientManagedApplication>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

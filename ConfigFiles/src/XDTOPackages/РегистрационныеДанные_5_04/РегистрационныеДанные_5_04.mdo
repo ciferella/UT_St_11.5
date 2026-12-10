@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="162bf629-50e8-4581-a16c-7b2a5113644b">
+  <name>РегистрационныеДанные_5_04</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрационные данные 5.04</value>
+  </synonym>
+  <namespace>http://www.1c.ru/edo/registration_5_04</namespace>
+</mdclass:XDTOPackage>

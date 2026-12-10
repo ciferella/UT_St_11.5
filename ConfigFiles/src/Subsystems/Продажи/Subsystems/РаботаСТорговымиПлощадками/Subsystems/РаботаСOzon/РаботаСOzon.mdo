@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="099be42b-07ca-4a96-b172-0f172b2c4e9f">
+  <name>РаботаСOzon</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с Ozon</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ПанельАдминистрированияПродажиНаOzon</content>
+  <subsystems>РаботаСOzonСлужебный</subsystems>
+  <parentSubsystem>Subsystem.Продажи.Subsystem.РаботаСТорговымиПлощадками</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5dd8ca9b-afbf-48be-86aa-b3a6bc40e9a2">
+  <name>ЧтениеНомеровПартийГИСМТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение резервирования номеров партий ГИС МТ</value>
+  </synonym>
+</mdclass:Role>

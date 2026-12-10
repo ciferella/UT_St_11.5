@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8b22149e-ddfb-457a-90ac-fe88991c679c">
+  <name>РаботаСЯндексМаркет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи на Яндекс Маркет</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ПанельАдминистрированияПродажиЯндексМаркет</content>
+  <subsystems>РаботаСЯндексМаркетСлужебный</subsystems>
+  <parentSubsystem>Subsystem.Продажи.Subsystem.РаботаСТорговымиПлощадками</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="adeaa7ac-f9da-4243-96b2-013ebe2a1174">
+  <producedTypes>
+    <refType typeId="789ca874-32f3-48bb-9556-31fc9e5c6947" valueTypeId="4a6acf8f-cf0a-4fb2-b478-2ba4fd613e92"/>
+    <listType typeId="ddb990f0-1439-4931-9413-961f89798a1b" valueTypeId="9e26b481-763b-438f-965a-28b7fdf022d7"/>
+    <managerType typeId="389eb64a-2fd4-4566-adbd-64ed94d1b667" valueTypeId="0ed71034-c996-472e-8277-1ce95a87e35d"/>
+  </producedTypes>
+  <name>ТипыИзмеряемыхВеличинИС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы измеряемых величин</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="77f91881-af03-420d-91dc-fb9bccb470af">
+    <name>Вес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9d243432-ef94-436e-b200-926518e6a144">
+    <name>Объем</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объем</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0aa28197-580c-4f88-8b5f-bd4870390afa">
+    <name>Длина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Длина</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="16672c36-e44d-4c13-adae-29f4a8f62187">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

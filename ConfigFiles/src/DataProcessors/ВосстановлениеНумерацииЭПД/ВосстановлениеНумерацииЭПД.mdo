@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e0a0f67-50bf-45de-87fc-6d504b42c165">
+  <producedTypes>
+    <objectType typeId="d6ad080c-af53-476a-8f34-33614e4880c5" valueTypeId="0f32f82f-d79b-458c-8be5-19afe8c002c1"/>
+    <managerType typeId="b20614c7-5d2f-468b-8a8e-5a555bf4fad5" valueTypeId="b7be61db-534c-470a-aec2-b28c045893b4"/>
+  </producedTypes>
+  <name>ВосстановлениеНумерацииЭПД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Восстановление нумерации документов ЭПД</value>
+  </synonym>
+  <defaultForm>DataProcessor.ВосстановлениеНумерацииЭПД.Form.Форма</defaultForm>
+  <forms uuid="20d9389c-928d-4db9-9534-ec9ac11a6256">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Восстановление нумерации документов ЭПД</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

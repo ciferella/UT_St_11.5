@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="df58ffed-dffc-4b4f-b0ec-93f5c33118fa">
+  <producedTypes>
+    <containerType typeId="58ee9b3f-b64a-447d-8878-96d8cfaccd2c" valueTypeId="e90d4fff-2e52-449f-aca5-aedb5f1a4ccc"/>
+  </producedTypes>
+  <name>МашиночитаемаяДоверенностьОбъектБЭД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Машиночитаемая доверенность объект БЭД</value>
+  </synonym>
+  <type>
+    <types>CatalogObject.МашиночитаемыеДоверенностиКонтрагентов</types>
+    <types>CatalogObject.МЧД003</types>
+    <types>CatalogObject.МашиночитаемыеДоверенностиОрганизаций</types>
+  </type>
+</mdclass:DefinedType>

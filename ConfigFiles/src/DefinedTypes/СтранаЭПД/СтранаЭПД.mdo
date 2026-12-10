@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e62b9508-bc81-435b-8dfd-fa1839b9081c">
+  <producedTypes>
+    <containerType typeId="c1472405-8165-47da-ba23-d2c5923a2a84" valueTypeId="38571c2f-368e-426b-bc1a-99a249ee972e"/>
+  </producedTypes>
+  <name>СтранаЭПД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Страна ЭПД</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.СтраныМира</types>
+    <types>CatalogRef.СтроковыеЗначенияЭПД</types>
+  </type>
+</mdclass:DefinedType>

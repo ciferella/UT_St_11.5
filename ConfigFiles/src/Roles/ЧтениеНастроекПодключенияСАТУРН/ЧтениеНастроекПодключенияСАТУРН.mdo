@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85e56e2f-022f-45a7-8bcf-0f7f0bb7e09b">
+  <name>ЧтениеНастроекПодключенияСАТУРН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение настроек подключения ФГИС &quot;Сатурн&quot;</value>
+  </synonym>
+</mdclass:Role>

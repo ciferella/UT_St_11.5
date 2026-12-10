@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonTemplate xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a6f34c7f-6c93-46be-9a2b-70a047bf0864">
+  <name>Сертификаты1СТСПИоТ_ru</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сертификаты 1С:ТС ПИоТ</value>
+  </synonym>
+  <templateType>BinaryData</templateType>
+</mdclass:CommonTemplate>
