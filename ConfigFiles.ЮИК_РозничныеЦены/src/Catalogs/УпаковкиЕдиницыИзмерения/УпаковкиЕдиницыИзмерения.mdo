@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="2aaa30cc-3545-47f1-9915-526fad6944e5" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" extendedConfigurationObject="c9cda7a7-da6f-4830-800a-70e77e3f6e9d">
+  <producedTypes>
+    <objectType typeId="e3657557-6cbb-4cf4-8127-919c954b424f" valueTypeId="f1d4ad82-80c9-47b1-9e99-dd305c369e2c" />
+    <refType typeId="f4ae49ac-3bff-431b-a143-36d68021f1df" valueTypeId="484ef5e9-f5ab-4e64-830e-59ceae504846" />
+    <selectionType typeId="cfc3795b-13bf-491b-a2ef-34882dad135d" valueTypeId="a423114c-1461-46c3-a9fa-1224d4739bd9" />
+    <listType typeId="4da70bc6-34a5-4e83-9807-4f1d18f09287" valueTypeId="77230e02-451c-4e7d-93f1-57c4649e7335" />
+    <managerType typeId="0dbe9950-409f-4323-b743-c57965a306fe" valueTypeId="0d80336a-59d0-4b61-a11e-c40f7453f56c" />
+  </producedTypes>
+  <name>УпаковкиЕдиницыИзмерения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

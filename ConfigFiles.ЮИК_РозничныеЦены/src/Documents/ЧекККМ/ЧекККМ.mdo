@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="2222a608-9235-489f-9fcf-1caca13e19a0" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" extendedConfigurationObject="c285371e-3f47-40b7-ae0f-80022d7c7f9a">
+  <producedTypes>
+    <objectType typeId="72f4df33-ffda-453b-9d65-af34c506df73" valueTypeId="327889b4-5cc0-4d68-9991-40a4ae981266" />
+    <refType typeId="82b70c10-e393-48c0-86ee-657667d48c34" valueTypeId="2abc65cb-ac38-4dbf-8ba8-2d6965b6e169" />
+    <selectionType typeId="db93b00e-c966-4876-8c60-e0034336e88c" valueTypeId="12468782-56d5-40eb-8e56-fb6147ed6395" />
+    <listType typeId="46bd9288-f928-4871-ac6b-6682b9bb9ba0" valueTypeId="176ffd6b-c2c2-4aba-a889-6143c7a8dfa4" />
+    <managerType typeId="f683d4fb-a4f7-49a5-bafa-78f41571c113" valueTypeId="359feed3-4ad7-4164-ae7c-d4c77662dae5" />
+  </producedTypes>
+  <name>ЧекККМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>
