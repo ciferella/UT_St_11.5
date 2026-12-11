@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="be7c1dc9-539e-4605-9a34-c217a62d20d4" xmlns:core="http://g5.1c.ru/v8/dt/mcore">
+  <producedTypes>
+    <selectionType typeId="2ba084da-69f6-443f-ab44-a51e830c7030" valueTypeId="6d034e79-5aa4-43a1-8d53-97cea21f9cab" />
+    <listType typeId="d09d5a14-d0f9-4577-8a7c-605008e23a21" valueTypeId="fe01f7e8-2035-499d-a908-1f9294904f4e" />
+    <managerType typeId="bd53f409-3130-4ed5-81e1-3e0ec8567dda" valueTypeId="2f1a30c7-c75d-400a-889c-01c720732be0" />
+    <recordSetType typeId="c2841670-cb43-464f-bc91-d07ebd895b76" valueTypeId="fe4413e7-9db9-4518-816e-6c7f5ef91326" />
+    <recordKeyType typeId="dde51d01-3f67-410c-af6c-f9cd88a28eec" valueTypeId="7882fb61-8218-466b-88e5-8e7514199f31" />
+    <recordType typeId="9d628b27-bd5d-49fa-8889-98652a798aff" valueTypeId="6dd851ae-23ad-48c4-a98d-31a853e9bf87" />
+    <recordManagerType typeId="d99a7c15-318f-42b2-bddb-db58dc8964e7" valueTypeId="2410c4bd-edf3-4d76-a17b-fae1ad3b0724" />
+  </producedTypes>
+  <name>ЮИК_РозничныеЦены</name>
+  <synonym>
+    <key>ru</key>
+    <value>ЮИК. Розничные цены</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c4b182e4-54f1-455b-bd87-5be119c031dd">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена из строки чека</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </resources>
+  <resources uuid="797375bb-06ed-46ee-82b3-73f8bf0a1992">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество в единицах хранения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </resources>
+  <resources uuid="c53ad23a-bd9b-4121-8894-cc3f77e925d5">
+    <name>КоличествоУпаковок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество в единицах продажи</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </resources>
+  <resources uuid="12a38c93-91f9-4f50-82f4-080c638b0fe4">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма строки с учетом скидок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </resources>
+  <attributes uuid="24aa9623-adb1-4ce4-8de3-0c645ef0fb18">
+    <name>ДатаЧека</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата и время чека</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers />
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <attributes uuid="70a07620-e1cc-4296-94ee-1d0090dbcc38">
+    <name>НомерДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер документа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>11</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <attributes uuid="7fc6c441-be43-4f96-ab7b-22f45b10d8a1">
+    <name>НомерЧекаККМ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер чека ККМ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>8</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <attributes uuid="5326c15d-de81-498e-88a8-422e54a87f15">
+    <name>КассаККМ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Касса ККМ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КассыККМ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <attributes uuid="12b6d225-e2e0-4a4b-8bad-6361c8197580">
+    <name>Валюта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Валюта чека</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Валюты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <attributes uuid="8c85cc1d-9c3a-4d2e-bbf6-64af7f77cac0">
+    <name>Упаковка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Упаковка</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УпаковкиЕдиницыИзмерения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </attributes>
+  <dimensions uuid="f3badc5f-519f-4e34-b71c-515fc1ee6fd6">
+    <name>ИдентификаторЧека</name>
+    <synonym>
+      <key>ru</key>
+      <value>UUID исходного чека</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>36</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="ddb741f5-00bb-48df-87e3-78ef14fc9702">
+    <name>НомерСтрокиЧека</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номер строки чека</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>9</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </dimensions>
+  <dimensions uuid="5e13b986-d73a-42ac-adc6-edbe0f8d2783">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </dimensions>
+  <dimensions uuid="a17fd70f-e522-4434-840d-f24590ad7fc6">
+    <name>Характеристика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристика</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ХарактеристикиНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </dimensions>
+</mdclass:InformationRegister>

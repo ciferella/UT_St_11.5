@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="9b849495-39d2-4f37-a5c7-5c4e20faa5e2" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" extendedConfigurationObject="7aadbb67-f93e-43bb-9f53-f14d2c2a347a">
+  <producedTypes>
+    <objectType typeId="4ebf4961-a0c6-4405-8009-d19189b15ae2" valueTypeId="9b30bfc0-0060-4366-8652-73da9aef56f2" />
+    <refType typeId="5aa8f200-2608-4a7f-ba0d-a981c2d46ba1" valueTypeId="30a5f73e-6988-4593-8711-523c714892ae" />
+    <selectionType typeId="b85129f7-4fb0-4939-8cbf-cbe5aa883ca6" valueTypeId="2823cbea-cc42-4e04-9f78-5d58f26febcb" />
+    <listType typeId="899d6f8f-e3be-4a77-ba34-3cc643bf6c42" valueTypeId="b67ed7de-b2da-45c0-ba12-3ebc6e4a3e33" />
+    <managerType typeId="6d940216-ccdb-45a2-aa67-eda9aabb2f3f" valueTypeId="be95da46-083d-41e4-97d7-36653b07dfa6" />
+  </producedTypes>
+  <name>Валюты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>
